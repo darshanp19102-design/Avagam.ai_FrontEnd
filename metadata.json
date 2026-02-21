@@ -1,0 +1,7 @@
+{
+  "name": "Avagama.ai",
+  "description": "AI-powered process evaluation and prioritization platform for enterprises, featuring intelligent decision-making, risk analysis, and automation readiness scoring.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
